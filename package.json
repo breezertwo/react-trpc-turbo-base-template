@@ -16,8 +16,7 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "prettier": "^3.4.2",
-    "prettier-plugin-tailwindcss": "^0.6.11",
-    "turbo": "2.4.0"
+    "prettier": "^3.5.3",
+    "turbo": "2.4.4"
   }
 }
