@@ -13,13 +13,13 @@
     "start": "node dist/server.js"
   },
   "dependencies": {
-    "@trpc/server": "11.4.1",
+    "@trpc/server": "11.5.1",
     "cors": "^2.8.5",
-    "dotenv": "^16.5.0",
+    "dotenv": "^17.2.2",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "superjson": "^2.2.2",
-    "zod": "^3.25.67"
+    "zod": "^4.1.8"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
@@ -27,12 +27,12 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^22.14.1",
-    "cross-env": "^7.0.3",
-    "eslint": "^9.29.0",
+    "@types/node": "^24.5.0",
+    "cross-env": "^10.0.0",
+    "eslint": "^9.35.0",
     "rimraf": "^6.0.1",
     "tsc-alias": "^1.8.16",
-    "tsx": "^4.20.3",
-    "typescript": "^5.8.3"
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
   }
 }
