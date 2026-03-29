@@ -17,6 +17,6 @@
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "prettier": "3.8.1",
-    "turbo": "2.8.14"
+    "turbo": "2.8.21"
   }
 }
