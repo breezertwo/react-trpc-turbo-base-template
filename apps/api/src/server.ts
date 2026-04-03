@@ -27,7 +27,9 @@ async function bootstrap() {
   );
 
   if (process.env.NODE_ENV === 'development') {
-    app.get('/', (_, res) => res.send('<h2>Server is running!</h2>'));
+    app.get('/', (_, res) => {
+      res.send('<h2>Server is running!</h2>');
+    });
   }
 
   app.listen(port, () => {

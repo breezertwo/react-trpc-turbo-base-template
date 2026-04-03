@@ -2,17 +2,15 @@
   "extends": "@repo/typescript-config/node.json",
   "compilerOptions": {
     "outDir": "dist",
-
-    "baseUrl": ".",
     "paths": {
-      "@api/*": ["./src/*"]
+      "@api/*": ["./src/*"],
     },
-    "rootDir": "./src"
+    "rootDir": "./src",
   },
   "tsc-alias": {
     "resolveFullPaths": true,
-    "verbose": false
+    "verbose": false,
   },
   "include": ["src"],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules"],
 }
