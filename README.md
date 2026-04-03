@@ -49,7 +49,7 @@ pnpm --filter @repo/api [commmand]
 
 ## Oxc Tooling
 
-This project uses [Oxc](https://oxc.rs/) — a Rust-based JavaScript toolchain — for both linting and formatting.
+This project uses [Oxc](https://oxc.rs/) - a Rust-based JavaScript toolchain - for both linting and formatting.
 
 ### Oxlint
 
@@ -66,9 +66,4 @@ Run: `pnpm fmt`
 ## Zed Editor
 
 This repo includes premade settings for the Zed language server to correctly use Oxfmt to format files on save.
-`.zed/settings.json` configures first-class Oxc support:
-
-- **oxlint LSP** — runs `onType`, applies safe auto-fixes, treats unused disable directives as errors
-- **oxfmt LSP** — formats on save
-
 If you use Zed, everything works out of the box after [installing the Oxc extension](https://github.com/oxc-project/oxc-zed).
