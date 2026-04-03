@@ -2,7 +2,6 @@ import { Link, Outlet, createRootRouteWithContext, useRouterState } from '@tanst
 import type { QueryClient } from '@tanstack/react-query';
 import type { TRPCOptionsProxy } from '@trpc/tanstack-react-query';
 import type { AppRouter } from '@api/router';
-import styled from 'styled-components';
 
 export interface RouterAppContext {
   trpc: TRPCOptionsProxy<AppRouter>;
@@ -13,22 +12,6 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
   component: RootComponent,
 });
 
-const Navigation = styled.nav`
-  display: flex;
-  padding-top: 16px;
-  padding-bottom: 16px;
-  gap: 8px;
-`;
-
-const LinkElement = styled(Link)`
-  color: black;
-  background-color: #e0e0e0;
-  padding: 4px;
-  padding-left: 8px;
-  padding-right: 8px;
-  border-radius: 4px;
-`;
-
 function RootComponent() {
   const isFetching = useRouterState({ select: (s) => s.isLoading });
 
@@ -38,18 +21,23 @@ function RootComponent() {
         <header>
           <h3>react-trpc-monorepo-template</h3>
           {isFetching ? <span>Loading...</span> : null}
-          <Navigation>
+          <nav style={{ display: 'flex', paddingTop: 16, paddingBottom: 16, gap: 8, alignItems: 'center' }}>
             {(
               [
                 ['/', 'Home'],
                 ['/dashboard', 'Dashboard'],
               ] as const
             ).map(([to, label]) => (
-              <LinkElement key={to} to={to} preload="intent" activeProps={{ style: { fontWeight: 'bold', backgroundColor: '#d0d0d0' } }}>
+              <Link
+                key={to}
+                to={to}
+                preload="intent"
+                activeProps={{ style: { fontWeight: 'bold', backgroundColor: '#d0d0d0', padding: '4px 8px', borderRadius: 4 } }}
+              >
                 {label}
-              </LinkElement>
+              </Link>
             ))}
-          </Navigation>
+          </nav>
         </header>
         <Outlet />
       </main>
