@@ -1,13 +1,15 @@
 {
-  "extends": "@repo/typescript-config/node.json",
+  "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
+    "rootDir": "./src",
     "outDir": "dist",
-
-    "baseUrl": ".",
-    "paths": {
-      "@api/*": ["./src/*"]
-    },
-    "rootDir": "./src"
+    "lib": ["esnext", "dom"],
+    "target": "esnext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "strict": true,
+    "noEmit": false,
+    "skipLibCheck": true
   },
   "tsc-alias": {
     "resolveFullPaths": true,

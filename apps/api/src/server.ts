@@ -2,8 +2,7 @@ import { createExpressMiddleware } from '@trpc/server/adapters/express';
 import cors from 'cors';
 import 'dotenv/config';
 import express from 'express';
-
-import { appRouter } from '@api/router';
+import { appRouter } from './router';
 
 async function bootstrap() {
   const port = process.env.PORT || 3000;
@@ -27,7 +26,9 @@ async function bootstrap() {
   );
 
   if (process.env.NODE_ENV === 'development') {
-    app.get('/', (_, res) => res.send('<h2>Server is running!</h2>'));
+    app.get('/', (_, res) => {
+      res.send('<h2>Server is running!</h2>');
+    });
   }
 
   app.listen(port, () => {
