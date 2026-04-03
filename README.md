@@ -9,7 +9,6 @@ A full-stack monorepo template using tRPC for end-to-end type safety between an 
 | Monorepo   | pnpm workspaces + Turbo                           |
 | Backend    | Express 5, tRPC 11, Zod 4                         |
 | Frontend   | React 19, Vite 8, TanStack Router, TanStack Query |
-| Language   | TypeScript 6                                      |
 | Linting    | Oxlint                                            |
 | Formatting | Oxfmt                                             |
 
@@ -49,7 +48,7 @@ pnpm --filter @repo/api [commmand]
 
 ## Oxc Tooling
 
-This project uses [Oxc](https://oxc.rs/) - a Rust-based JavaScript toolchain - for both linting and formatting.
+This project uses [Oxc](https://oxc.rs/) for both linting and formatting.
 
 ### Oxlint
 
