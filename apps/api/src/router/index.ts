@@ -1,5 +1,5 @@
-import { router } from '@api/trpc';
-import { helloRouter } from '@api/router/hello';
+import { router } from '../trpc';
+import { helloRouter } from '../router/hello';
 
 export const appRouter = router({
   hello: helloRouter,

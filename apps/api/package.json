@@ -8,21 +8,20 @@
   "scripts": {
     "dev": "cross-env NODE_ENV=development tsx watch src/server",
     "lint": "oxlint src",
-    "type-check": "tsc",
-    "build": "rimraf dist && tsc --noEmit false && tsc-alias",
+    "typecheck": "tsc",
+    "build": "rimraf dist && tsc && tsc-alias",
     "start": "node dist/server.js"
   },
   "dependencies": {
     "@trpc/server": "11.16.0",
     "cors": "2.8.6",
-    "dotenv": "17.3.1",
+    "dotenv": "17.4.0",
     "express": "5.2.1",
     "jsonwebtoken": "9.0.3",
     "superjson": "2.2.6",
     "zod": "4.3.6"
   },
   "devDependencies": {
-    "@repo/typescript-config": "workspace:*",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
