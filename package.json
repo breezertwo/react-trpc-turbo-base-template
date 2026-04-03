@@ -11,11 +11,11 @@
     "dev": "turbo dev",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "start:backend": "node apps/api/dist/server.js"
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "devDependencies": {
-    "prettier": "3.8.1",
+    "oxfmt": "0.43.0",
     "turbo": "2.8.21"
   }
 }

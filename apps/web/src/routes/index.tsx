@@ -17,7 +17,7 @@ const Index = () => {
   const { data, isLoading } = useQuery(trpc.hello.get.queryOptions({ name: 'breezertwo' }));
 
   if (isLoading) {
-    return <span className="loader" />
+    return <span className="loader" />;
   }
 
   return (

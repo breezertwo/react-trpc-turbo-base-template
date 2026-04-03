@@ -15,12 +15,13 @@
     "noUnusedParameters": true,
     "skipLibCheck": true,
     "moduleDetection": "force",
+    "strict": true,
     "jsx": "react-jsx",
     "paths": {
       "@/*": ["./src/*"],
-      "@api/*": ["../api/src/*"],
-    },
+      "@api/*": ["../api/src/*"]
+    }
   },
   "include": ["src"],
-  "references": [{ "path": "./tsconfig.node.json" }],
+  "references": [{ "path": "./tsconfig.node.json" }]
 }

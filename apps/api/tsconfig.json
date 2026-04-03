@@ -9,12 +9,12 @@
     "esModuleInterop": true,
     "strict": true,
     "noEmit": false,
-    "skipLibCheck": true,
+    "skipLibCheck": true
   },
   "tsc-alias": {
     "resolveFullPaths": true,
-    "verbose": false,
+    "verbose": false
   },
   "include": ["src"],
-  "exclude": ["node_modules"],
+  "exclude": ["node_modules"]
 }
