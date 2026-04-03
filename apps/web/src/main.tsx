@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { RouterProvider } from '@tanstack/react-router';
 import { createRouter } from './router';
 
-import './style/loader.css';
+import './style/root.css';
 
 const router = createRouter();
 
