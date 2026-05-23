@@ -1,14 +1,61 @@
 @import './loader.css';
+@import './index.css';
 
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html,
 body {
-  margin: 0;
-  padding: 0;
-  height: 100%;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #0f0f18;
+    color: #e8e8f0;
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 56px;
+    border-bottom: 1px solid #1e1e32;
+    background: #0f0f18;
+    position: sticky;
+    top: 0;
+    padding: 16px;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+main {
+    padding: 24px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.link {
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #a0a0c0;
+    text-decoration: none;
+
+}
+.active {
+    color: #e8e8f0;
+    background: #1e1e32;
+    font-weight: 600;
 }

@@ -1,0 +1,23 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-self: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+}
+
+.title {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.body {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
