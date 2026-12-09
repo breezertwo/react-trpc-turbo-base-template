@@ -3,17 +3,17 @@
   "compilerOptions": {
     "rootDir": "./src",
     "outDir": "dist",
-    "lib": ["esnext", "dom"],
+    "lib": ["esnext"],
+    "types": ["node"],
     "target": "esnext",
-    "moduleResolution": "bundler",
-    "esModuleInterop": true,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
     "strict": true,
-    "noEmit": false,
     "skipLibCheck": true
-  },
-  "tsc-alias": {
-    "resolveFullPaths": true,
-    "verbose": false
   },
   "include": ["src"],
   "exclude": ["node_modules"]

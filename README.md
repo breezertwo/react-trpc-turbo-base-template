@@ -34,7 +34,8 @@ pnpm dev          # starts both api and web concurrently via Turbo
 ```bash
 pnpm dev           # run all apps in development mode
 pnpm build         # build all apps
-pnpm lint          # run oxlint across all apps
+pnpm typecheck     # type-check all apps
+pnpm lint          # run oxlint (type-aware) across the whole repo
 pnpm fmt           # format all files with oxfmt
 pnpm fmt:check     # check formatting without writing
 ```
@@ -52,7 +53,7 @@ This project uses [Oxc](https://oxc.rs/) for both linting and formatting.
 
 ### Oxlint
 
-Per-app configs at `apps/api/.oxlintrc.json` and `apps/web/.oxlintrc.json`.
+Single config at root `.oxlintrc.json`, with type-aware rules (`no-deprecated`, `no-floating-promises`) enabled. Web-only rules (React, a11y) live in an `overrides` entry for `apps/web/**`.
 
 Run: `pnpm lint`
 

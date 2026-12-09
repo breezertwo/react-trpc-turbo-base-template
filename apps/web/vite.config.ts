@@ -14,9 +14,4 @@ export default defineConfig({
     }),
     react(),
   ],
-  css: {
-    postcss: {
-      plugins: [],
-    },
-  },
 });

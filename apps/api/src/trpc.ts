@@ -1,7 +1,7 @@
 import { initTRPC, type inferRouterInputs, type inferRouterOutputs } from '@trpc/server';
 import type { Request, Response } from 'express';
 import superjson from 'superjson';
-import type { AppRouter } from './router';
+import type { AppRouter } from './router/index.ts';
 
 type Context = {
   req: Request;
