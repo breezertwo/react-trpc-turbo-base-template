@@ -1,4 +1,4 @@
-import { Link, Outlet, createRootRouteWithContext, useRouterState } from '@tanstack/react-router';
+import { Link, Outlet, createRootRouteWithContext } from '@tanstack/react-router';
 import type { QueryClient } from '@tanstack/react-query';
 import type { TRPCOptionsProxy } from '@trpc/tanstack-react-query';
 import type { AppRouter } from '@api/router';
@@ -13,21 +13,6 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
 });
 
 function RootComponent() {
-  const isFetching = useRouterState({ select: (s) => s.isLoading });
-
-  if (isFetching)
-    return (
-      <div
-        className="wrapper"
-        style={{
-          alignItems: 'center',
-          justifyContent: 'center',
-        }}
-      >
-        <div className="loader" />
-      </div>
-    );
-
   return (
     <div className="wrapper">
       <header>

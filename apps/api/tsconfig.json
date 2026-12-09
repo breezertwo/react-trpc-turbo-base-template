@@ -3,7 +3,8 @@
   "compilerOptions": {
     "rootDir": "./src",
     "outDir": "dist",
-    "lib": ["esnext", "dom"],
+    "lib": ["esnext"],
+    "types": ["node"],
     "target": "esnext",
     "moduleResolution": "bundler",
     "esModuleInterop": true,

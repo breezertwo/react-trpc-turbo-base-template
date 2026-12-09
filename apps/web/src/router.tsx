@@ -9,7 +9,7 @@ import type { PropsWithChildren } from 'react';
 
 export const queryClient = new QueryClient();
 
-export const trpc: ReturnType<typeof createTRPCOptionsProxy<AppRouter>> = createTRPCOptionsProxy<AppRouter>({
+export const trpc = createTRPCOptionsProxy<AppRouter>({
   client: createTRPCClient({
     router: routerType<AppRouter>(),
     links: [
