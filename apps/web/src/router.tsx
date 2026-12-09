@@ -1,6 +1,6 @@
 import { createRouter as createTanStackRouter } from '@tanstack/react-router';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { createTRPCClient, httpBatchLink } from '@trpc/client';
+import { createTRPCClient, httpBatchLink, routerType } from '@trpc/client';
 import { createTRPCOptionsProxy } from '@trpc/tanstack-react-query';
 import superjson from 'superjson';
 import type { AppRouter } from '@api/router';
@@ -11,6 +11,7 @@ export const queryClient = new QueryClient();
 
 export const trpc: ReturnType<typeof createTRPCOptionsProxy<AppRouter>> = createTRPCOptionsProxy<AppRouter>({
   client: createTRPCClient({
+    router: routerType<AppRouter>(),
     links: [
       httpBatchLink({
         url: `${import.meta.env.VITE_API_URL}/trpc`,
