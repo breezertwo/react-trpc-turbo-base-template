@@ -6,29 +6,23 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "dev": "cross-env NODE_ENV=development tsx watch src/server",
-    "lint": "oxlint src",
-    "typecheck": "tsc",
-    "build": "rimraf dist && tsc && tsc-alias",
+    "dev": "node --watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc",
     "start": "node dist/server.js"
   },
   "dependencies": {
-    "@trpc/server": "11.36.7",
+    "@trpc/server": "catalog:",
     "cors": "2.8.6",
     "dotenv": "18.0.10",
     "express": "5.3.0",
-    "superjson": "2.2.7",
-    "zod": "4.6.7"
+    "superjson": "catalog:",
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
     "@types/node": "^24.19.4",
-    "cross-env": "10.1.0",
-    "oxlint": "1.97.0",
-    "rimraf": "6.1.4",
-    "tsc-alias": "1.9.12",
-    "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "typescript": "catalog:"
   }
 }
