@@ -24,11 +24,6 @@ apps/
 
 Set environment variable in API
 
-```bash
-pnpm install
-pnpm dev          # starts both api and web concurrently via Turbo
-```
-
 ## Commands
 
 ```bash
@@ -53,7 +48,7 @@ This project uses [Oxc](https://oxc.rs/) for both linting and formatting.
 
 ### Oxlint
 
-Single config at root `.oxlintrc.json`, with type-aware rules (`no-deprecated`, `no-floating-promises`) enabled. Web-only rules (React, a11y) live in an `overrides` entry for `apps/web/**`.
+Single config at root `.oxlintrc.json`, with type-aware rules (`no-deprecated`, `no-floating-promises`) enabled. Web-only rules (React, a11y) via `overrides` entry for `apps/web/**` only.
 
 Run: `pnpm lint`
 

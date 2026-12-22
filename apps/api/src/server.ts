@@ -4,7 +4,6 @@ import 'dotenv/config';
 import express from 'express';
 import { appRouter } from './router/index.ts';
 
-// Like Express itself, treat anything that isn't explicitly production as development.
 const isDev = process.env.NODE_ENV !== 'production';
 
 function bootstrap() {
