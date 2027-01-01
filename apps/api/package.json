@@ -9,7 +9,7 @@
     "dev": "node --watch src/server.ts",
     "typecheck": "tsc --noEmit",
     "build": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc",
-    "start": "node dist/server.js"
+    "start": "NODE_ENV=production node dist/server.js"
   },
   "dependencies": {
     "@trpc/server": "catalog:",

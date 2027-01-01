@@ -32,7 +32,8 @@ function bootstrap() {
     });
   }
 
-  app.listen(port, () => {
+  app.listen(port, (error) => {
+    if (error) throw error;
     console.log(`App listening on port: ${port}`);
   });
 }

@@ -16,8 +16,7 @@
     "strict": true,
     "jsx": "react-jsx",
     "paths": {
-      "@/*": ["./src/*"],
-      "@api/*": ["../api/src/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": ["src"],

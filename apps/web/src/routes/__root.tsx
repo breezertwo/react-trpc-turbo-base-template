@@ -1,7 +1,7 @@
 import { Link, Outlet, createRootRouteWithContext } from '@tanstack/react-router';
 import type { QueryClient } from '@tanstack/react-query';
 import type { TRPCOptionsProxy } from '@trpc/tanstack-react-query';
-import type { AppRouter } from '@api/router';
+import type { AppRouter } from '@repo/api';
 
 export interface RouterAppContext {
   trpc: TRPCOptionsProxy<AppRouter>;

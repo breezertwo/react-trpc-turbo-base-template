@@ -276,9 +276,6 @@ importers:
       superjson:
         specifier: 'catalog:'
         version: 2.2.7
-      zod:
-        specifier: 'catalog:'
-        version: 4.6.7
     devDependencies:
       '@repo/api':
         specifier: workspace:*
