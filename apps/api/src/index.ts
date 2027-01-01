@@ -1,2 +1,2 @@
-export type { AppRouter } from './router';
-export type { RouterInput, RouterOutput } from './trpc';
+export type { AppRouter } from './router/index.ts';
+export type { RouterInput, RouterOutput } from './trpc.ts';

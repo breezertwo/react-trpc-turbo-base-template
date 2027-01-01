@@ -1,4 +1,4 @@
-import { createLazyFileRoute } from '@tanstack/react-router';
+import { createFileRoute } from '@tanstack/react-router';
 
 function DashboardComponent() {
   return (
@@ -8,6 +8,6 @@ function DashboardComponent() {
   );
 }
 
-export const Route = createLazyFileRoute('/dashboard')({
+export const Route = createFileRoute('/dashboard')({
   component: DashboardComponent,
 });
